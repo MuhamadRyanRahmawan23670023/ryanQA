@@ -1,0 +1,33 @@
+{
+  "successPage": {
+    "url": "https://grnstore.my.id/generator-config-http-custom/result/70bf4bf6f42740b5b5db8063b43f496c/",
+    "text": "GRNStore Blog Login Register Home Config HC Hasil Config berhasil dibuat! MY_CONFIG.hc sedang diunduh otomatis. Tidak mulai? Download manual. Butuh config lain? Generate Config Lagi Lihat Paket VPN Premium",
+    "downloadLinks": [],
+    "shot": "MTC-18c_success_page.png"
+  },
+  "postOff": {
+    "status": 302,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "postOn": {
+    "status": 302,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "postWithV2ray": {
+    "status": 302,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "postXSS": {
+    "status": 302,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "identicalOffOn": true
+}

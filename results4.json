@@ -1,0 +1,280 @@
+{
+  "presets": [
+    {
+      "v": "axis-whatsapp-sni-ssh",
+      "t": "Axis Whatsapp sni ssh · SSH"
+    },
+    {
+      "v": "axis-game-booster-ssh",
+      "t": "Axis game booster ssh · SSH"
+    },
+    {
+      "v": "axis-unlimited-games-ssh",
+      "t": "Axis unlimited games ssh · SSH"
+    },
+    {
+      "v": "axis-wa-ssl",
+      "t": "Axis wa ssl · SSL"
+    },
+    {
+      "v": "edu-payload-ssh-v1",
+      "t": "Edu payload ssh v1 · SSH"
+    },
+    {
+      "v": "edu-payload-ssh-v2",
+      "t": "Edu payload ssh v2 · SSH"
+    },
+    {
+      "v": "ilped-ssh-v1",
+      "t": "Ilped ssh v1 · SSH"
+    },
+    {
+      "v": "spotify-ssh",
+      "t": "Spotify ssh · SSH"
+    },
+    {
+      "v": "spotify-ws-tls",
+      "t": "Spotify ws tls · V2Ray"
+    },
+    {
+      "v": "wa-timur-2",
+      "t": "WA TIMUR · V2Ray"
+    },
+    {
+      "v": "wa-timur",
+      "t": "Wa timur · V2Ray"
+    },
+    {
+      "v": "wa-timur-v2",
+      "t": "Wa timur v2 · V2Ray"
+    },
+    {
+      "v": "conference-ip-ws-wilcard-ntls",
+      "t": "conference IP ws wilcard NTls · V2Ray"
+    },
+    {
+      "v": "iflix-sni-ssh",
+      "t": "iflix sni ssh · SSL"
+    },
+    {
+      "v": "ilped-all-tkp-ws-wc",
+      "t": "ilped all tkp ws wc · V2Ray"
+    },
+    {
+      "v": "test-ssl-payload",
+      "t": "test ssl + payload · SSL"
+    },
+    {
+      "v": "tsel-ilped-jateng-jabar-kalimantan",
+      "t": "tsel ilped jateng jabar kalimantan · V2Ray"
+    },
+    {
+      "v": "instagram-sni-tls",
+      "t": "instagram sni Tls · V2Ray"
+    },
+    {
+      "v": "facebook-ws-tls",
+      "t": "Facebook WS Tls · V2Ray"
+    },
+    {
+      "v": "tiktok-ip-ws-tls-wilcard",
+      "t": "Tiktok IP WS Tls Wilcard · V2Ray"
+    },
+    {
+      "v": "iflix-xtra-kuota-sni-barat",
+      "t": "iflix xtra kuota SNI Barat · V2Ray"
+    },
+    {
+      "v": "conference-ws-wilcard-tls",
+      "t": "conference ws wilcard Tls · V2Ray"
+    },
+    {
+      "v": "conference-ip-ws-wilcard-tls",
+      "t": "conference IP ws wilcard Tls · V2Ray"
+    },
+    {
+      "v": "edu-sumatra-ssh-enhanced",
+      "t": "Edu Sumatra SSH Enhanced · SSH"
+    },
+    {
+      "v": "edu-timur-ws-tls",
+      "t": "Edu Timur ws Tls · V2Ray"
+    }
+  ],
+  "visibilityPerPreset": [
+    {
+      "preset": "axis-whatsapp-sni-ssh",
+      "ssh": true,
+      "v2ray": false,
+      "wildcard": false
+    },
+    {
+      "preset": "axis-game-booster-ssh",
+      "ssh": true,
+      "v2ray": false,
+      "wildcard": false
+    },
+    {
+      "preset": "axis-unlimited-games-ssh",
+      "ssh": true,
+      "v2ray": false,
+      "wildcard": false
+    },
+    {
+      "preset": "axis-wa-ssl",
+      "ssh": true,
+      "v2ray": false,
+      "wildcard": false
+    },
+    {
+      "preset": "edu-payload-ssh-v1",
+      "ssh": true,
+      "v2ray": false,
+      "wildcard": false
+    },
+    {
+      "preset": "edu-payload-ssh-v2",
+      "ssh": true,
+      "v2ray": false,
+      "wildcard": false
+    },
+    {
+      "preset": "ilped-ssh-v1",
+      "ssh": true,
+      "v2ray": false,
+      "wildcard": false
+    },
+    {
+      "preset": "spotify-ssh",
+      "ssh": true,
+      "v2ray": false,
+      "wildcard": false
+    },
+    {
+      "preset": "spotify-ws-tls",
+      "ssh": false,
+      "v2ray": true,
+      "wildcard": false
+    },
+    {
+      "preset": "wa-timur-2",
+      "ssh": false,
+      "v2ray": true,
+      "wildcard": false
+    },
+    {
+      "preset": "wa-timur",
+      "ssh": false,
+      "v2ray": true,
+      "wildcard": false
+    },
+    {
+      "preset": "wa-timur-v2",
+      "ssh": false,
+      "v2ray": true,
+      "wildcard": false
+    },
+    {
+      "preset": "conference-ip-ws-wilcard-ntls",
+      "ssh": false,
+      "v2ray": true,
+      "wildcard": true
+    },
+    {
+      "preset": "iflix-sni-ssh",
+      "ssh": true,
+      "v2ray": false,
+      "wildcard": false
+    },
+    {
+      "preset": "ilped-all-tkp-ws-wc",
+      "ssh": false,
+      "v2ray": true,
+      "wildcard": true
+    },
+    {
+      "preset": "test-ssl-payload",
+      "ssh": true,
+      "v2ray": false,
+      "wildcard": false
+    },
+    {
+      "preset": "tsel-ilped-jateng-jabar-kalimantan",
+      "ssh": false,
+      "v2ray": true,
+      "wildcard": false
+    },
+    {
+      "preset": "instagram-sni-tls",
+      "ssh": false,
+      "v2ray": true,
+      "wildcard": false
+    },
+    {
+      "preset": "facebook-ws-tls",
+      "ssh": false,
+      "v2ray": true,
+      "wildcard": false
+    },
+    {
+      "preset": "tiktok-ip-ws-tls-wilcard",
+      "ssh": false,
+      "v2ray": true,
+      "wildcard": true
+    },
+    {
+      "preset": "iflix-xtra-kuota-sni-barat",
+      "ssh": false,
+      "v2ray": true,
+      "wildcard": false
+    },
+    {
+      "preset": "conference-ws-wilcard-tls",
+      "ssh": false,
+      "v2ray": true,
+      "wildcard": true
+    },
+    {
+      "preset": "conference-ip-ws-wilcard-tls",
+      "ssh": false,
+      "v2ray": true,
+      "wildcard": true
+    },
+    {
+      "preset": "edu-sumatra-ssh-enhanced",
+      "ssh": true,
+      "v2ray": false,
+      "wildcard": false
+    },
+    {
+      "preset": "edu-timur-ws-tls",
+      "ssh": false,
+      "v2ray": true,
+      "wildcard": false
+    }
+  ],
+  "off": {
+    "ok": true,
+    "file": "off_MY_CONFIG.hc",
+    "bytes": 35976,
+    "sha256": "2a3810e1b6b69705a0ff52e360806318",
+    "printableRatio": 0
+  },
+  "onVis": {
+    "ssh": null,
+    "v2ray": null,
+    "wildcard": null
+  },
+  "on": {
+    "ok": false,
+    "error": "page.waitForEvent: Timeout 20000ms exceeded while waiting for event \"download\"",
+    "pageText": "GRNStore\nBlog\nLogin\nRegister\nHome\nConfig HC\nHasil\nConfig berhasil dibuat!\n\nMY_CONFIG.hc sedang diunduh otomatis. Tidak mulai? Download manual.\n\nButuh config lain?\n\nGenerate Config Lagi\nLihat Paket VPN"
+  },
+  "emptyName": {
+    "ok": true,
+    "file": "noname_Axis_Whatsapp_sni_ssh.hc",
+    "bytes": 36072,
+    "sha256": "4379291a449a7189ae4de689f9c84bf3",
+    "printableRatio": 0
+  }
+}

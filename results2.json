@@ -1,0 +1,175 @@
+{
+  "harga": {
+    "before": {
+      "container": "\n      \n        \n        Memuat produk...\n      \n    ",
+      "html": "\n      <div class=\"ph-loading\">\n        <div class=\"ph-loading__spinner\"></div>\n        <div>Memuat produk...</div>\n      </div>\n    ",
+      "activeTab": null
+    },
+    "after": {
+      "container": "\n      \n        \n        Memuat produk...\n      \n    ",
+      "cards": 1,
+      "activeTab": null
+    },
+    "network": [
+      "200 https://grnstore.my.id/harga/",
+      "200 https://grnstore.my.id/cdn-cgi/speculation",
+      "200 https://grnstore.my.id/static/logogrn.a20811a22f0c.webp",
+      "200 https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap",
+      "200 https://www.googletagmanager.com/gtag/js?id=G-ELE1WS668C",
+      "200 https://api.onesignal.com/sync/ca1d6614-1e5b-4539-a66a-2356e8796c3c/web",
+      "200 https://www.google.co.id/ads/ga-audiences?v=1&t=sr&slf_rd=1&_r=4&ngs=1&ibt=1&tid=G-ELE1WS668C&cid=1677591495.1797185564&gtm=45je6c91v9243801369za208zd",
+      "204 https://stats.g.doubleclick.net/g/collect?v=2&ngs=1&ibt=1&tid=G-ELE1WS668C&cid=1677591495.1797185564&gtm=45je6c91v9243801369za208zd9243801369xf1&rcb=9",
+      "204 https://analytics.google.com/g/collect?v=2&tid=G-ELE1WS668C&gtm=45je6c91v9243801369za208zd9243801369xf1&_p=1797185563951&_gaz=1&gcd=13l3l3l3l1l1&npa=0",
+      "200 https://grnstore.my.id/cdn-cgi/challenge-platform/h/b/jsd/oneshot/9bc446e81c12/0.5920349629621199:1797183322:rsIW6sppj8zvac5DBXu7xdqgUXuWFwxiIOA5Gbm6K",
+      "204 https://grnstore.my.id/cdn-cgi/rum?",
+      "200 https://api.onesignal.com/apps/ca1d6614-1e5b-4539-a66a-2356e8796c3c/sdk/features/web/160901"
+    ],
+    "shot": "MTC-09_after_wait_15s.png"
+  },
+  "generatorFields": {
+    "before": {
+      "presetOptions": [
+        "axis-whatsapp-sni-ssh",
+        "axis-game-booster-ssh",
+        "axis-unlimited-games-ssh",
+        "axis-wa-ssl",
+        "edu-payload-ssh-v1",
+        "edu-payload-ssh-v2",
+        "ilped-ssh-v1",
+        "spotify-ssh"
+      ],
+      "presetRequired": true,
+      "required": [
+        "preset",
+        "host",
+        "port",
+        "username",
+        "password"
+      ],
+      "groupSshVisible": true,
+      "groupV2rayVisible": false,
+      "wildcardVisible": false
+    },
+    "afterEnhanced": {
+      "presetOptions": [
+        "axis-whatsapp-sni-ssh",
+        "axis-game-booster-ssh",
+        "axis-unlimited-games-ssh",
+        "axis-wa-ssl",
+        "edu-payload-ssh-v1",
+        "edu-payload-ssh-v2",
+        "ilped-ssh-v1",
+        "spotify-ssh"
+      ],
+      "presetRequired": true,
+      "required": [
+        "preset",
+        "host",
+        "port",
+        "username",
+        "password"
+      ],
+      "groupSshVisible": true,
+      "groupV2rayVisible": false,
+      "wildcardVisible": false
+    }
+  },
+  "validSubmit": {
+    "form": {
+      "valid": true
+    },
+    "dl": {
+      "ok": true,
+      "file": "MY_CONFIG.hc",
+      "bytes": 35976,
+      "head": "c397c3a4c280c28cc29ec3b5c3a2c383c2acc2a4c3b1c391c3a4c287c280c299"
+    },
+    "shot": "MTC-18b_valid_download.png"
+  },
+  "enhancedSubmit": {
+    "vis": {
+      "v2rayVisible": false,
+      "wildcardVisible": false,
+      "formValid": true
+    },
+    "dl": {
+      "ok": true,
+      "file": "MY_CONFIG.hc",
+      "bytes": 35976,
+      "head": "c397c3a4c280c28cc29ec3b5c3a2c383c2acc2a4c3b1c391c3a4c287c280c299"
+    },
+    "shot": "MTC-26_enhanced.png"
+  },
+  "emptyFields": {
+    "formValid": false,
+    "invalid": [
+      {
+        "id": "preset",
+        "valid": true,
+        "msg": ""
+      },
+      {
+        "id": "host",
+        "valid": false,
+        "msg": "Please fill out this field."
+      },
+      {
+        "id": "port",
+        "valid": false,
+        "msg": "Please fill out this field."
+      },
+      {
+        "id": "username",
+        "valid": false,
+        "msg": "Please fill out this field."
+      },
+      {
+        "id": "password",
+        "valid": false,
+        "msg": "Please fill out this field."
+      }
+    ],
+    "shot": "MTC-20b_empty_all.png"
+  },
+  "onlyPresetEmpty": {
+    "presetValue": "axis-whatsapp-sni-ssh",
+    "presetValid": true,
+    "msg": "",
+    "formValid": true,
+    "shot": "MTC-20c_only_preset_empty.png"
+  },
+  "xss": {
+    "dialog": null,
+    "dl": {
+      "ok": true,
+      "file": "scriptalert1script.hc",
+      "bytes": 36104,
+      "head": "c397c3a4c280c28cc29ec3b5c3a2c383c2acc2a4c3b1c391c3a4c287c280c299"
+    },
+    "scriptTextInFile": false,
+    "shot": "MTC-24b_xss.png"
+  },
+  "doubleSubmit": {
+    "a": {
+      "ok": true,
+      "file": "MY_CONFIG.hc",
+      "bytes": 35976,
+      "head": "c397c3a4c280c28cc29ec3b5c3a2c383c2acc2a4c3b1c391c3a4c287c280c299"
+    },
+    "b": {
+      "ok": true,
+      "file": "MY_CONFIG.hc",
+      "bytes": 35976,
+      "head": "c397c3a4c280c28cc29ec3b5c3a2c383c2acc2a4c3b1c391c3a4c287c280c299"
+    }
+  },
+  "home": {
+    "status": 200,
+    "wa": {
+      "anchors": [],
+      "anyWhatsappText": false,
+      "textSnippet": null
+    },
+    "shot": "MTC-06_home_whatsapp.png"
+  }
+}

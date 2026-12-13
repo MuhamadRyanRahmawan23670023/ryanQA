@@ -1,0 +1,232 @@
+{
+  "cases": [
+    {
+      "label": "ssh_enhanced_on",
+      "preset": "axis-whatsapp-sni-ssh",
+      "enhanced": true,
+      "enhancedDom": {
+        "checked": false,
+        "visible": false,
+        "className": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "labelText": null,
+        "labelVisible": null
+      },
+      "enhancedCheckedAfter": true,
+      "fieldVisibility": {
+        "host": {
+          "visible": true,
+          "required": true
+        },
+        "port": {
+          "visible": true,
+          "required": true
+        },
+        "username": {
+          "visible": true,
+          "required": true
+        },
+        "password": {
+          "visible": true,
+          "required": true
+        },
+        "v2ray_uri": {
+          "visible": false,
+          "required": false
+        },
+        "wildcard_addr": {
+          "visible": false,
+          "required": false
+        },
+        "name": {
+          "visible": true,
+          "required": false
+        }
+      },
+      "filled": {
+        "host": true,
+        "port": true,
+        "username": true,
+        "password": true,
+        "v2ray_uri": false,
+        "wildcard_addr": false,
+        "name": true
+      },
+      "beforeSubmit": {
+        "formValid": true,
+        "invalid": []
+      },
+      "download": {
+        "suggestedFilename": "MY_CONFIG.hc",
+        "savedAs": "ssh_enhanced_on_MY_CONFIG.hc",
+        "bytes": 35972,
+        "sha256": "9fd1767d0d85762accf17d7c4327fe83707ffc31f94454b3a71554a4336a3bbe"
+      },
+      "afterUrl": "https://grnstore.my.id/generator-config-http-custom/result/2eac894d6e23417db25b9106dd01f0af/"
+    },
+    {
+      "label": "wildcard_base",
+      "preset": "conference-ip-ws-wilcard-ntls",
+      "enhanced": false,
+      "enhancedDom": {
+        "checked": false,
+        "visible": false,
+        "className": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "labelText": null,
+        "labelVisible": null
+      },
+      "enhancedCheckedAfter": false,
+      "fieldVisibility": {
+        "host": {
+          "visible": false,
+          "required": false
+        },
+        "port": {
+          "visible": false,
+          "required": false
+        },
+        "username": {
+          "visible": false,
+          "required": false
+        },
+        "password": {
+          "visible": false,
+          "required": false
+        },
+        "v2ray_uri": {
+          "visible": true,
+          "required": false
+        },
+        "wildcard_addr": {
+          "visible": true,
+          "required": false
+        },
+        "name": {
+          "visible": true,
+          "required": false
+        }
+      },
+      "filled": {
+        "host": false,
+        "port": false,
+        "username": false,
+        "password": false,
+        "v2ray_uri": true,
+        "wildcard_addr": true,
+        "name": true
+      },
+      "beforeSubmit": {
+        "formValid": true,
+        "invalid": []
+      },
+      "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"download\"",
+      "pageText": "GRNStore Blog Login Register Home Config HC Generator Config HTTP Custom (.hc) Buat config SSH & V2Ray (Trojan/VMess/VLESS) siap impor — gratis, tanpa perlu daftar. Pilih bug, isi data, download .hc. Input tidak valid: Wildcard address tidak valid (I"
+    },
+    {
+      "label": "wildcard_changed",
+      "preset": "conference-ip-ws-wilcard-ntls",
+      "enhanced": false,
+      "wildcard_addr": "*.changed.example.com",
+      "enhancedDom": {
+        "checked": false,
+        "visible": false,
+        "className": "",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "labelText": null,
+        "labelVisible": null
+      },
+      "enhancedCheckedAfter": false,
+      "fieldVisibility": {
+        "host": {
+          "visible": false,
+          "required": false
+        },
+        "port": {
+          "visible": false,
+          "required": false
+        },
+        "username": {
+          "visible": false,
+          "required": false
+        },
+        "password": {
+          "visible": false,
+          "required": false
+        },
+        "v2ray_uri": {
+          "visible": true,
+          "required": false
+        },
+        "wildcard_addr": {
+          "visible": true,
+          "required": false
+        },
+        "name": {
+          "visible": true,
+          "required": false
+        }
+      },
+      "filled": {
+        "host": false,
+        "port": false,
+        "username": false,
+        "password": false,
+        "v2ray_uri": true,
+        "wildcard_addr": true,
+        "name": true
+      },
+      "beforeSubmit": {
+        "formValid": true,
+        "invalid": []
+      },
+      "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"download\"",
+      "pageText": "GRNStore Blog Login Register Home Config HC Generator Config HTTP Custom (.hc) Buat config SSH & V2Ray (Trojan/VMess/VLESS) siap impor — gratis, tanpa perlu daftar. Pilih bug, isi data, download .hc. Input tidak valid: Wildcard address tidak valid (I"
+    },
+    {
+      "label": "v2ray_enhanced_on",
+      "preset": "wa-timur",
+      "enhanced": true,
+      "error": "page.goto: net::ERR_NETWORK_IO_SUSPENDED at https://grnstore.my.id/generator-config-http-custom/",
+      "pageText": null
+    }
+  ],
+  "summary": {
+    "sshEnhancedChecked": true,
+    "sshOffHashKnown": "2a3810e1b6b69705a0ff52e3608063185503c0b1a8aa247b16847b8f660796d1",
+    "sshEnhancedHash": "9fd1767d0d85762accf17d7c4327fe83707ffc31f94454b3a71554a4336a3bbe",
+    "sshEnhancedChangesFile": true,
+    "wildcardBaseHash": null,
+    "wildcardChangedHash": null,
+    "wildcardChangesFile": false,
+    "v2rayBaseHashKnown": "13ff294890871a30e94a2c0fe55957a862937378d4967301ff64bdc394e06756",
+    "v2rayEnhancedChangesFile": true
+  }
+}

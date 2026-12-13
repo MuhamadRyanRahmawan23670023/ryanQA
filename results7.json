@@ -1,0 +1,764 @@
+{
+  "cases": [
+    {
+      "label": "ssh_off_1",
+      "preset": "axis-whatsapp-sni-ssh",
+      "enhanced": false,
+      "enhancedChecked": false,
+      "formState": {
+        "preset": {
+          "visible": true,
+          "required": true,
+          "disabled": false,
+          "type": "select-one"
+        },
+        "enhanced": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "checkbox"
+        },
+        "host": {
+          "visible": true,
+          "required": true,
+          "disabled": false,
+          "type": "text"
+        },
+        "port": {
+          "visible": true,
+          "required": true,
+          "disabled": false,
+          "type": "number"
+        },
+        "username": {
+          "visible": true,
+          "required": true,
+          "disabled": false,
+          "type": "text"
+        },
+        "password": {
+          "visible": true,
+          "required": true,
+          "disabled": false,
+          "type": "text"
+        },
+        "v2ray_uri": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "textarea"
+        },
+        "wildcard_addr": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        },
+        "name": {
+          "visible": true,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        }
+      },
+      "values": {
+        "host": "sg1.example.com",
+        "port": "443",
+        "username": "user",
+        "password": "pass",
+        "name": "MY CONFIG",
+        "v2ray_uri": "vless://test-user@sg1.example.com:443?type=ws&security=tls#QA-TEST",
+        "wildcard_addr": "*.example.com",
+        "host_filled": true,
+        "port_filled": true,
+        "username_filled": true,
+        "password_filled": true,
+        "name_filled": true,
+        "v2ray_uri_filled": false,
+        "wildcard_addr_filled": false
+      },
+      "beforeSubmit": {
+        "url": "https://grnstore.my.id/generator-config-http-custom/",
+        "formValid": true,
+        "invalidFields": []
+      },
+      "download": {
+        "label": "ssh_off_1",
+        "suggestedFilename": "MY_CONFIG.hc",
+        "savedAs": "ssh_off_1_MY_CONFIG.hc",
+        "bytes": 35976,
+        "sha256": "2a3810e1b6b69705a0ff52e3608063185503c0b1a8aa247b16847b8f660796d1"
+      },
+      "afterSubmitUrl": "https://grnstore.my.id/generator-config-http-custom/result/09d52e37d39d4d91852bfe9975dde629/"
+    },
+    {
+      "label": "ssh_off_2",
+      "preset": "axis-whatsapp-sni-ssh",
+      "enhanced": false,
+      "enhancedChecked": false,
+      "formState": {
+        "preset": {
+          "visible": true,
+          "required": true,
+          "disabled": false,
+          "type": "select-one"
+        },
+        "enhanced": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "checkbox"
+        },
+        "host": {
+          "visible": true,
+          "required": true,
+          "disabled": false,
+          "type": "text"
+        },
+        "port": {
+          "visible": true,
+          "required": true,
+          "disabled": false,
+          "type": "number"
+        },
+        "username": {
+          "visible": true,
+          "required": true,
+          "disabled": false,
+          "type": "text"
+        },
+        "password": {
+          "visible": true,
+          "required": true,
+          "disabled": false,
+          "type": "text"
+        },
+        "v2ray_uri": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "textarea"
+        },
+        "wildcard_addr": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        },
+        "name": {
+          "visible": true,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        }
+      },
+      "values": {
+        "host": "sg1.example.com",
+        "port": "443",
+        "username": "user",
+        "password": "pass",
+        "name": "MY CONFIG",
+        "v2ray_uri": "vless://test-user@sg1.example.com:443?type=ws&security=tls#QA-TEST",
+        "wildcard_addr": "*.example.com",
+        "host_filled": true,
+        "port_filled": true,
+        "username_filled": true,
+        "password_filled": true,
+        "name_filled": true,
+        "v2ray_uri_filled": false,
+        "wildcard_addr_filled": false
+      },
+      "beforeSubmit": {
+        "url": "https://grnstore.my.id/generator-config-http-custom/",
+        "formValid": true,
+        "invalidFields": []
+      },
+      "download": {
+        "label": "ssh_off_2",
+        "suggestedFilename": "MY_CONFIG.hc",
+        "savedAs": "ssh_off_2_MY_CONFIG.hc",
+        "bytes": 35976,
+        "sha256": "2a3810e1b6b69705a0ff52e3608063185503c0b1a8aa247b16847b8f660796d1"
+      },
+      "afterSubmitUrl": "https://grnstore.my.id/generator-config-http-custom/result/11a53658be99463fa1b3e67c4d1dfe22/"
+    },
+    {
+      "label": "ssh_on",
+      "preset": "axis-whatsapp-sni-ssh",
+      "enhanced": true,
+      "error": "locator.check: Timeout 5000ms exceeded.",
+      "pageText": "GRNStore Blog Login Register Home Config HC Generator Config HTTP Custom (.hc) Buat config SSH & V2Ray (Trojan/VMess/VLESS) siap impor — gratis, tanpa perlu daftar. Pilih bug, isi data, download .hc. Masukkan data akun VPN milikmu (host/port/user/pass atau server/uuid). Tidak ada data yang disimpan "
+    },
+    {
+      "label": "ssh_host_changed",
+      "preset": "axis-whatsapp-sni-ssh",
+      "enhanced": false,
+      "host": "sg2.example.com",
+      "enhancedChecked": false,
+      "formState": {
+        "preset": {
+          "visible": true,
+          "required": true,
+          "disabled": false,
+          "type": "select-one"
+        },
+        "enhanced": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "checkbox"
+        },
+        "host": {
+          "visible": true,
+          "required": true,
+          "disabled": false,
+          "type": "text"
+        },
+        "port": {
+          "visible": true,
+          "required": true,
+          "disabled": false,
+          "type": "number"
+        },
+        "username": {
+          "visible": true,
+          "required": true,
+          "disabled": false,
+          "type": "text"
+        },
+        "password": {
+          "visible": true,
+          "required": true,
+          "disabled": false,
+          "type": "text"
+        },
+        "v2ray_uri": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "textarea"
+        },
+        "wildcard_addr": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        },
+        "name": {
+          "visible": true,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        }
+      },
+      "values": {
+        "host": "sg2.example.com",
+        "port": "443",
+        "username": "user",
+        "password": "pass",
+        "name": "MY CONFIG",
+        "v2ray_uri": "vless://test-user@sg1.example.com:443?type=ws&security=tls#QA-TEST",
+        "wildcard_addr": "*.example.com",
+        "host_filled": true,
+        "port_filled": true,
+        "username_filled": true,
+        "password_filled": true,
+        "name_filled": true,
+        "v2ray_uri_filled": false,
+        "wildcard_addr_filled": false
+      },
+      "beforeSubmit": {
+        "url": "https://grnstore.my.id/generator-config-http-custom/",
+        "formValid": true,
+        "invalidFields": []
+      },
+      "download": {
+        "label": "ssh_host_changed",
+        "suggestedFilename": "MY_CONFIG.hc",
+        "savedAs": "ssh_host_changed_MY_CONFIG.hc",
+        "bytes": 35976,
+        "sha256": "7de6f686ca7b040befd8a22b862b673265586747ca7bdf304ffa6fd5542af091"
+      },
+      "afterSubmitUrl": "https://grnstore.my.id/generator-config-http-custom/result/59c65056ea8e4b90af5b7192904bd68f/"
+    },
+    {
+      "label": "ssh_name_changed",
+      "preset": "axis-whatsapp-sni-ssh",
+      "enhanced": false,
+      "name": "OTHER CONFIG",
+      "enhancedChecked": false,
+      "formState": {
+        "preset": {
+          "visible": true,
+          "required": true,
+          "disabled": false,
+          "type": "select-one"
+        },
+        "enhanced": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "checkbox"
+        },
+        "host": {
+          "visible": true,
+          "required": true,
+          "disabled": false,
+          "type": "text"
+        },
+        "port": {
+          "visible": true,
+          "required": true,
+          "disabled": false,
+          "type": "number"
+        },
+        "username": {
+          "visible": true,
+          "required": true,
+          "disabled": false,
+          "type": "text"
+        },
+        "password": {
+          "visible": true,
+          "required": true,
+          "disabled": false,
+          "type": "text"
+        },
+        "v2ray_uri": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "textarea"
+        },
+        "wildcard_addr": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        },
+        "name": {
+          "visible": true,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        }
+      },
+      "values": {
+        "host": "sg1.example.com",
+        "port": "443",
+        "username": "user",
+        "password": "pass",
+        "name": "OTHER CONFIG",
+        "v2ray_uri": "vless://test-user@sg1.example.com:443?type=ws&security=tls#QA-TEST",
+        "wildcard_addr": "*.example.com",
+        "host_filled": true,
+        "port_filled": true,
+        "username_filled": true,
+        "password_filled": true,
+        "name_filled": true,
+        "v2ray_uri_filled": false,
+        "wildcard_addr_filled": false
+      },
+      "beforeSubmit": {
+        "url": "https://grnstore.my.id/generator-config-http-custom/",
+        "formValid": true,
+        "invalidFields": []
+      },
+      "download": {
+        "label": "ssh_name_changed",
+        "suggestedFilename": "OTHER_CONFIG.hc",
+        "savedAs": "ssh_name_changed_OTHER_CONFIG.hc",
+        "bytes": 36000,
+        "sha256": "eab78a09f9854b524d77edc5873522d4ed6b3f86d86ee3e2477dd627870fccb2"
+      },
+      "afterSubmitUrl": "https://grnstore.my.id/generator-config-http-custom/result/e653c3063f9542d687248fbc1d41b7a5/"
+    },
+    {
+      "label": "v2ray_base",
+      "preset": "wa-timur",
+      "enhanced": false,
+      "enhancedChecked": false,
+      "formState": {
+        "preset": {
+          "visible": true,
+          "required": true,
+          "disabled": false,
+          "type": "select-one"
+        },
+        "enhanced": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "checkbox"
+        },
+        "host": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        },
+        "port": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "number"
+        },
+        "username": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        },
+        "password": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        },
+        "v2ray_uri": {
+          "visible": true,
+          "required": false,
+          "disabled": false,
+          "type": "textarea"
+        },
+        "wildcard_addr": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        },
+        "name": {
+          "visible": true,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        }
+      },
+      "values": {
+        "host": "sg1.example.com",
+        "port": "443",
+        "username": "user",
+        "password": "pass",
+        "name": "MY CONFIG",
+        "v2ray_uri": "vless://test-user@sg1.example.com:443?type=ws&security=tls#QA-TEST",
+        "wildcard_addr": "*.example.com",
+        "host_filled": false,
+        "port_filled": false,
+        "username_filled": false,
+        "password_filled": false,
+        "name_filled": true,
+        "v2ray_uri_filled": true,
+        "wildcard_addr_filled": false
+      },
+      "beforeSubmit": {
+        "url": "https://grnstore.my.id/generator-config-http-custom/",
+        "formValid": true,
+        "invalidFields": []
+      },
+      "download": {
+        "label": "v2ray_base",
+        "suggestedFilename": "MY_CONFIG.hc",
+        "savedAs": "v2ray_base_MY_CONFIG.hc",
+        "bytes": 82300,
+        "sha256": "13ff294890871a30e94a2c0fe55957a862937378d4967301ff64bdc394e06756"
+      },
+      "afterSubmitUrl": "https://grnstore.my.id/generator-config-http-custom/result/59301cce00cd40e2b27e654e635d24c6/"
+    },
+    {
+      "label": "v2ray_uri_changed",
+      "preset": "wa-timur",
+      "enhanced": false,
+      "v2ray_uri": "vless://other@sg2.example.com:8443?type=ws&security=tls#QA-CHANGED",
+      "enhancedChecked": false,
+      "formState": {
+        "preset": {
+          "visible": true,
+          "required": true,
+          "disabled": false,
+          "type": "select-one"
+        },
+        "enhanced": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "checkbox"
+        },
+        "host": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        },
+        "port": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "number"
+        },
+        "username": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        },
+        "password": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        },
+        "v2ray_uri": {
+          "visible": true,
+          "required": false,
+          "disabled": false,
+          "type": "textarea"
+        },
+        "wildcard_addr": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        },
+        "name": {
+          "visible": true,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        }
+      },
+      "values": {
+        "host": "sg1.example.com",
+        "port": "443",
+        "username": "user",
+        "password": "pass",
+        "name": "MY CONFIG",
+        "v2ray_uri": "vless://other@sg2.example.com:8443?type=ws&security=tls#QA-CHANGED",
+        "wildcard_addr": "*.example.com",
+        "host_filled": false,
+        "port_filled": false,
+        "username_filled": false,
+        "password_filled": false,
+        "name_filled": true,
+        "v2ray_uri_filled": true,
+        "wildcard_addr_filled": false
+      },
+      "beforeSubmit": {
+        "url": "https://grnstore.my.id/generator-config-http-custom/",
+        "formValid": true,
+        "invalidFields": []
+      },
+      "download": {
+        "label": "v2ray_uri_changed",
+        "suggestedFilename": "MY_CONFIG.hc",
+        "savedAs": "v2ray_uri_changed_MY_CONFIG.hc",
+        "bytes": 82172,
+        "sha256": "ee779b5053922ba902f3de959a98df344005129321ffd9caf36be3421cbd420a"
+      },
+      "afterSubmitUrl": "https://grnstore.my.id/generator-config-http-custom/result/c0ea945fc38f40df9d5b9a9b893c9359/"
+    },
+    {
+      "label": "v2ray_wildcard_changed",
+      "preset": "wa-timur",
+      "enhanced": false,
+      "wildcard_addr": "*.changed.example.com",
+      "enhancedChecked": false,
+      "formState": {
+        "preset": {
+          "visible": true,
+          "required": true,
+          "disabled": false,
+          "type": "select-one"
+        },
+        "enhanced": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "checkbox"
+        },
+        "host": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        },
+        "port": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "number"
+        },
+        "username": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        },
+        "password": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        },
+        "v2ray_uri": {
+          "visible": true,
+          "required": false,
+          "disabled": false,
+          "type": "textarea"
+        },
+        "wildcard_addr": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        },
+        "name": {
+          "visible": true,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        }
+      },
+      "values": {
+        "host": "sg1.example.com",
+        "port": "443",
+        "username": "user",
+        "password": "pass",
+        "name": "MY CONFIG",
+        "v2ray_uri": "vless://test-user@sg1.example.com:443?type=ws&security=tls#QA-TEST",
+        "wildcard_addr": "*.changed.example.com",
+        "host_filled": false,
+        "port_filled": false,
+        "username_filled": false,
+        "password_filled": false,
+        "name_filled": true,
+        "v2ray_uri_filled": true,
+        "wildcard_addr_filled": false
+      },
+      "beforeSubmit": {
+        "url": "https://grnstore.my.id/generator-config-http-custom/",
+        "formValid": true,
+        "invalidFields": []
+      },
+      "download": {
+        "label": "v2ray_wildcard_changed",
+        "suggestedFilename": "MY_CONFIG.hc",
+        "savedAs": "v2ray_wildcard_changed_MY_CONFIG.hc",
+        "bytes": 82300,
+        "sha256": "13ff294890871a30e94a2c0fe55957a862937378d4967301ff64bdc394e06756"
+      },
+      "afterSubmitUrl": "https://grnstore.my.id/generator-config-http-custom/result/475d609aac5c4f73b018dc61f62a0775/"
+    },
+    {
+      "label": "v2ray_name_changed",
+      "preset": "wa-timur",
+      "enhanced": false,
+      "name": "OTHER V2RAY",
+      "enhancedChecked": false,
+      "formState": {
+        "preset": {
+          "visible": true,
+          "required": true,
+          "disabled": false,
+          "type": "select-one"
+        },
+        "enhanced": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "checkbox"
+        },
+        "host": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        },
+        "port": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "number"
+        },
+        "username": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        },
+        "password": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        },
+        "v2ray_uri": {
+          "visible": true,
+          "required": false,
+          "disabled": false,
+          "type": "textarea"
+        },
+        "wildcard_addr": {
+          "visible": false,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        },
+        "name": {
+          "visible": true,
+          "required": false,
+          "disabled": false,
+          "type": "text"
+        }
+      },
+      "values": {
+        "host": "sg1.example.com",
+        "port": "443",
+        "username": "user",
+        "password": "pass",
+        "name": "OTHER V2RAY",
+        "v2ray_uri": "vless://test-user@sg1.example.com:443?type=ws&security=tls#QA-TEST",
+        "wildcard_addr": "*.example.com",
+        "host_filled": false,
+        "port_filled": false,
+        "username_filled": false,
+        "password_filled": false,
+        "name_filled": true,
+        "v2ray_uri_filled": true,
+        "wildcard_addr_filled": false
+      },
+      "beforeSubmit": {
+        "url": "https://grnstore.my.id/generator-config-http-custom/",
+        "formValid": true,
+        "invalidFields": []
+      },
+      "download": {
+        "label": "v2ray_name_changed",
+        "suggestedFilename": "OTHER_V2RAY.hc",
+        "savedAs": "v2ray_name_changed_OTHER_V2RAY.hc",
+        "bytes": 82316,
+        "sha256": "2337a9069534b37494fc70136b52c973a0c4f2184911e6a6edb5c3a69f236575"
+      },
+      "afterSubmitUrl": "https://grnstore.my.id/generator-config-http-custom/result/6c4c7bb7c4964bcb8aac45d916713dc1/"
+    }
+  ],
+  "summary": {
+    "deterministicSameInput": true,
+    "enhancedChangesFile": true,
+    "hostChangesFile": true,
+    "nameChangesFile": true,
+    "v2rayUriChangesFile": true,
+    "wildcardChangesFile": false,
+    "v2rayNameChangesFile": true,
+    "hashes": {
+      "ssh_off_1": "2a3810e1b6b69705a0ff52e3608063185503c0b1a8aa247b16847b8f660796d1",
+      "ssh_off_2": "2a3810e1b6b69705a0ff52e3608063185503c0b1a8aa247b16847b8f660796d1",
+      "ssh_on": null,
+      "ssh_host_changed": "7de6f686ca7b040befd8a22b862b673265586747ca7bdf304ffa6fd5542af091",
+      "ssh_name_changed": "eab78a09f9854b524d77edc5873522d4ed6b3f86d86ee3e2477dd627870fccb2",
+      "v2ray_base": "13ff294890871a30e94a2c0fe55957a862937378d4967301ff64bdc394e06756",
+      "v2ray_uri_changed": "ee779b5053922ba902f3de959a98df344005129321ffd9caf36be3421cbd420a",
+      "v2ray_wildcard_changed": "13ff294890871a30e94a2c0fe55957a862937378d4967301ff64bdc394e06756",
+      "v2ray_name_changed": "2337a9069534b37494fc70136b52c973a0c4f2184911e6a6edb5c3a69f236575"
+    }
+  }
+}

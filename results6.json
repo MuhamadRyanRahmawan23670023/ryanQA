@@ -1,0 +1,30 @@
+{
+  "off": {
+    "label": "cmp_off",
+    "resultPage": "https://grnstore.my.id/generator-config-http-custom/result/8b8fce30eda540ada4be8a3536edaad0/",
+    "linkCandidates": [],
+    "file": null
+  },
+  "on": {
+    "label": "cmp_on",
+    "resultPage": "https://grnstore.my.id/generator-config-http-custom/result/bf9680a31cc04bffa86679500d48d048/",
+    "linkCandidates": [],
+    "file": null
+  },
+  "v2ray": {
+    "label": "cmp_v2ray",
+    "resultPage": "https://grnstore.my.id/generator-config-http-custom/",
+    "linkCandidates": [],
+    "file": null
+  },
+  "xss": {
+    "label": "cmp_xss",
+    "resultPage": "https://grnstore.my.id/generator-config-http-custom/",
+    "linkCandidates": [],
+    "file": null
+  },
+  "offVsOn": {
+    "sameBytes": true,
+    "sameHash": true
+  }
+}

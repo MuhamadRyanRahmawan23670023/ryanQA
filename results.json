@@ -1,0 +1,576 @@
+{
+  "startedAt": "2026-12-13T18:08:28.742Z",
+  "pages": {
+    "/login/": {
+      "id": "MTC-35",
+      "status": 403,
+      "title": "Tunggu sebentar...",
+      "shot": "MTC-35__login_.png",
+      "err": null,
+      "h1": "grnstore.my.id",
+      "visibleModal": [],
+      "brokenImages": [
+        "https://grnstore.my.id/favicon.ico"
+      ],
+      "imgCount": 1,
+      "bodyTextLen": 261,
+      "cfChallenge": true
+    },
+    "/register/": {
+      "id": "MTC-42",
+      "status": 403,
+      "title": "Tunggu sebentar...",
+      "shot": "MTC-42__register_.png",
+      "err": null,
+      "h1": "grnstore.my.id",
+      "visibleModal": [],
+      "brokenImages": [
+        "https://grnstore.my.id/favicon.ico"
+      ],
+      "imgCount": 1,
+      "bodyTextLen": 261,
+      "cfChallenge": true
+    },
+    "/halaman-tidak-ada-404/": {
+      "id": "MTC-07",
+      "status": 404,
+      "title": "404 - Halaman Tidak Ditemukan",
+      "shot": "MTC-07__halaman_tidak_ada_404_.png",
+      "err": null,
+      "h1": "HALAMAN TIDAK DITEMUKAN",
+      "visibleModal": [],
+      "brokenImages": [],
+      "imgCount": 1,
+      "bodyTextLen": 180,
+      "cfChallenge": true
+    },
+    "/blog/": {
+      "id": "MTC-29",
+      "status": 200,
+      "title": "Blog GRNStore | Tips Digital & Tutorial PPOB, VPN, Pulsa",
+      "shot": "MTC-29__blog_.png",
+      "err": null,
+      "h1": "Tips & Tutorial Digital",
+      "visibleModal": [],
+      "brokenImages": [],
+      "imgCount": 4,
+      "bodyTextLen": 3123,
+      "cfChallenge": false
+    },
+    "/harga/": {
+      "id": "MTC-08",
+      "status": 200,
+      "title": "Daftar Harga Realtime Pulsa, Token PLN, VPN & Akrab - GRNStore",
+      "shot": "MTC-08__harga_.png",
+      "err": null,
+      "h1": "Daftar Harga Produk GRNStore",
+      "visibleModal": [],
+      "brokenImages": [],
+      "imgCount": 1,
+      "bodyTextLen": 1053,
+      "cfChallenge": false
+    },
+    "/generator-config-http-custom/": {
+      "id": "MTC-17",
+      "status": 200,
+      "title": "Generator Config HTTP Custom (.hc) Gratis — GRNStore",
+      "shot": "MTC-17__generator_config_http_custom_.png",
+      "err": null,
+      "h1": "Generator Config HTTP Custom (.hc)",
+      "visibleModal": [],
+      "brokenImages": [],
+      "imgCount": 1,
+      "bodyTextLen": 1727,
+      "cfChallenge": false
+    },
+    "/": {
+      "id": "MTC-01",
+      "status": 200,
+      "title": "GRNStore - Platform Digital PPOB & VPN All-in-One",
+      "shot": "MTC-01__.png",
+      "err": null,
+      "h1": "Satu akun, semua transaksi.",
+      "visibleModal": [
+        {
+          "cls": "grn-popup-overlay",
+          "text": "Download APLIKASI GRN STORE ANDA SEKARANG https://www.mediafire.com/file/bc0xunsq2ussryu/GRN_STORE_V3.apk/file"
+        },
+        {
+          "cls": "grn-popup-modal",
+          "text": "Download APLIKASI GRN STORE ANDA SEKARANG https://www.mediafire.com/file/bc0xunsq2ussryu/GRN_STORE_V3.apk/file"
+        },
+        {
+          "cls": "grn-popup-slides",
+          "text": "Download APLIKASI GRN STORE ANDA SEKARANG https://www.mediafire.com/file/bc0xunsq2ussryu/GRN_STORE_V3.apk/file"
+        },
+        {
+          "cls": "grn-popup-slide type-text",
+          "text": "Download APLIKASI GRN STORE ANDA SEKARANG https://www.mediafire.com/file/bc0xunsq2ussryu/GRN_STORE_V3.apk/file"
+        },
+        {
+          "cls": "popup-text-content",
+          "text": "Download APLIKASI GRN STORE ANDA SEKARANG https://www.mediafire.com/file/bc0xunsq2ussryu/GRN_STORE_V3.apk/file"
+        }
+      ],
+      "brokenImages": [],
+      "imgCount": 1,
+      "bodyTextLen": 3394,
+      "cfChallenge": false
+    }
+  },
+  "checks": [
+    {
+      "id": "MTC-02",
+      "item": "Popup promo saat kunjungan pertama",
+      "found": [
+        {
+          "cls": "grn-popup-overlay",
+          "text": "Download APLIKASI GRN STORE ANDA SEKARANG https://www.mediafire.com/file/bc0xunsq2ussryu/GRN_STORE_V3.apk/file",
+          "hasClose": true
+        },
+        {
+          "cls": "grn-popup-modal",
+          "text": "Download APLIKASI GRN STORE ANDA SEKARANG https://www.mediafire.com/file/bc0xunsq2ussryu/GRN_STORE_V3.apk/file",
+          "hasClose": true
+        },
+        {
+          "cls": "grn-popup-slides",
+          "text": "Download APLIKASI GRN STORE ANDA SEKARANG https://www.mediafire.com/file/bc0xunsq2ussryu/GRN_STORE_V3.apk/file",
+          "hasClose": false
+        },
+        {
+          "cls": "grn-popup-slide type-text",
+          "text": "Download APLIKASI GRN STORE ANDA SEKARANG https://www.mediafire.com/file/bc0xunsq2ussryu/GRN_STORE_V3.apk/file",
+          "hasClose": false
+        },
+        {
+          "cls": "popup-text-content",
+          "text": "Download APLIKASI GRN STORE ANDA SEKARANG https://www.mediafire.com/file/bc0xunsq2ussryu/GRN_STORE_V3.apk/file",
+          "hasClose": false
+        }
+      ],
+      "shot": "MTC-02_popup_first.png"
+    },
+    {
+      "id": "MTC-03",
+      "item": "Popup muncul lagi setelah refresh",
+      "found": [],
+      "shot": "MTC-03_popup_after_refresh.png"
+    },
+    {
+      "id": "MTC-06",
+      "item": "Link WhatsApp di landing",
+      "found": [],
+      "nav": [
+        {
+          "t": "GRNStore",
+          "h": "/"
+        },
+        {
+          "t": "Blog",
+          "h": "/blog/"
+        },
+        {
+          "t": "Login",
+          "h": "/login/"
+        },
+        {
+          "t": "Register",
+          "h": "/register/"
+        },
+        {
+          "t": "Mulai Sekarang",
+          "h": "/login/"
+        },
+        {
+          "t": "Semua",
+          "h": "/harga/"
+        },
+        {
+          "t": "Config HC\nGenerator gratis",
+          "h": "/generator-config-http-custom/"
+        },
+        {
+          "t": "Cek Harga\nTanpa perlu login",
+          "h": "/harga/"
+        },
+        {
+          "t": "Data\n2.336",
+          "h": "/harga/"
+        },
+        {
+          "t": "Games\n894",
+          "h": "/harga/"
+        },
+        {
+          "t": "Aktivasi Voucher\n858",
+          "h": "/harga/"
+        },
+        {
+          "t": "Pulsa\n648",
+          "h": "/harga/"
+        },
+        {
+          "t": "E-Money\n606",
+          "h": "/harga/"
+        },
+        {
+          "t": "Voucher\n493",
+          "h": "/harga/"
+        },
+        {
+          "t": "Lihat Semua Produk",
+          "h": "/harga/"
+        },
+        {
+          "t": "Buka Daftar Harga Lengkap",
+          "h": "/harga/"
+        },
+        {
+          "t": "DOWNLOAD APLIKASI GRN STORE",
+          "h": "/blog/download-aplikasi-grn-store/"
+        },
+        {
+          "t": "Baca selengkapnya",
+          "h": "/blog/download-aplikasi-grn-store/"
+        },
+        {
+          "t": "Panduan Lengkap Paket Data Internet Mura",
+          "h": "/blog/panduan-lengkap-paket-data-internet-murah-untuk-semua-operator-3/"
+        },
+        {
+          "t": "Baca selengkapnya",
+          "h": "/blog/panduan-lengkap-paket-data-internet-murah-untuk-semua-operator-3/"
+        }
+      ]
+    },
+    {
+      "id": "MTC-08..16",
+      "item": "Harga: tab + search",
+      "detail": {
+        "tabs": {
+          "found": true,
+          "count": 12,
+          "slugs": [
+            "aktivasi-perdana",
+            "aktivasi-voucher",
+            "data",
+            "e-money",
+            "games",
+            "masa-aktif",
+            "pln",
+            "paket-sms-dan-telpon",
+            "pulsa",
+            "streaming",
+            "tv",
+            "voucher"
+          ],
+          "labels": [
+            "Aktivasi Perdana",
+            "Aktivasi Voucher",
+            "Data",
+            "E-Money",
+            "Games",
+            "Masa Aktif",
+            "PLN",
+            "Paket SMS & Telpon",
+            "Pulsa",
+            "Streaming",
+            "TV",
+            "Voucher"
+          ]
+        },
+        "shotTabs": "MTC-08_tabs.png",
+        "pln": {
+          "text": " Memuat produk... ",
+          "cards": 1
+        },
+        "shotPln": "MTC-09_tab_pln.png",
+        "data": {
+          "text": " Memuat produk... ",
+          "cards": 1
+        },
+        "searchPLN": {
+          "text": " Memuat produk... ",
+          "cards": 1,
+          "html": 133,
+          "shot": "MTC-11_search_PLN.png"
+        },
+        "searchLower": {
+          "text": " Memuat produk... ",
+          "cards": 1,
+          "html": 133,
+          "shot": "MTC-13_search_lowercase.png"
+        },
+        "searchNone": {
+          "text": " Memuat produk... ",
+          "cards": 1,
+          "html": 133,
+          "shot": "MTC-12_search_none.png"
+        },
+        "searchThenTab": {
+          "text": " Memuat produk... ",
+          "cards": 1
+        }
+      }
+    },
+    {
+      "id": "MTC-17..28",
+      "item": "Generator Config",
+      "detail": {
+        "fields": [
+          {
+            "id": "preset",
+            "type": "select-one",
+            "required": true,
+            "min": null,
+            "max": null
+          },
+          {
+            "id": "preset-desc",
+            "required": false,
+            "min": null,
+            "max": null
+          },
+          {
+            "id": "enhanced-field",
+            "required": false,
+            "min": null,
+            "max": null
+          },
+          {
+            "id": "enhanced",
+            "type": "checkbox",
+            "required": false,
+            "min": null,
+            "max": null
+          },
+          {
+            "id": "group-ssh",
+            "required": false,
+            "min": null,
+            "max": null
+          },
+          {
+            "id": "host",
+            "type": "text",
+            "required": true,
+            "min": null,
+            "max": null
+          },
+          {
+            "id": "port",
+            "type": "number",
+            "required": true,
+            "min": "1",
+            "max": "65535"
+          },
+          {
+            "id": "username",
+            "type": "text",
+            "required": true,
+            "min": null,
+            "max": null
+          },
+          {
+            "id": "password",
+            "type": "text",
+            "required": true,
+            "min": null,
+            "max": null
+          },
+          {
+            "id": "group-v2ray",
+            "required": false,
+            "min": null,
+            "max": null
+          },
+          {
+            "id": "v2ray_uri",
+            "type": "textarea",
+            "required": false,
+            "min": null,
+            "max": null
+          },
+          {
+            "id": "wildcard-field",
+            "required": false,
+            "min": null,
+            "max": null
+          },
+          {
+            "id": "wildcard_addr",
+            "type": "text",
+            "required": false,
+            "min": null,
+            "max": null
+          },
+          {
+            "id": "name",
+            "type": "text",
+            "required": false,
+            "min": null,
+            "max": null
+          }
+        ],
+        "shotForm": "MTC-17_form_fields.png",
+        "validSubmit": {
+          "downloaded": true,
+          "filename": "MY_CONFIG.hc",
+          "error": null,
+          "shot": "MTC-18_valid_submit.png",
+          "contentPreview": "×äõâÃ¬¤ñÑä÷ãÈþ£¡ÚçÖðåÆü òÑ²×ôçÃ¬ª¥Ð»¡´Éûô¦Ö»×ö¶Ã¦ð÷äÝÙð¾Ãü¡¦àÜúà¨«¥Ô¶ö¿ª¦ Ó»Óôäý¢§Úä×ÝËö°Á­§£ÓàðµÃ§« ÛæÑÎó¿©¥ñ°Þ¥ãÉ¦£ò³ çÆ¨¥öÛçÒÜË¡´üóðæÒ¢±­ ñÓçÙÎö·¯£¤Ú¶÷äÁª§ñÒ°Ý¢°Á©§ðÚ·ÚÏñ¾ª¡ Ð´úåÆ¦¤ñÓäÔÜ µÂü¥öµÞËö´Ä¬§¤Ô¶ÜÌ¥à­¥¥Û°ÔÙËûàÆü ¡·ÜñâÈ¯ó÷·ó¿Ç­££ã ³Ä«÷õµÒÏúä§¡ö×²õâÁù¡öÔ¶ÒÛúåÅ¦ô¡¶ÜÝö²Çþô¤ÔãÔñâÇþ÷§Ú¶Öñ¾¨ö¥ÑµÝ÷çÁþ£ñÑç ¶©¥£±É à§«¦Ò°ÒÙË§·Æª¦öáÜÌ§±Å¯ñöáÕÌ÷ãÈ­ ÷Ö±ÝÉ¢åÇ­ð¥Ò±Öõ¿Â©¥ªÚäÝÌú·Áüñð· µù¤¦Ò±ËöàÀª¡ªçÎ¡â§ õÛàÖÌôâÁþ¢ªÒãÐ ²®ö«Ð°ÒÏúµùö¡Õ´Öö¾¨ó¦×áÜ ³Åûñ¢ÐµÒÙÈû´þ ñ¶Ìû¾Áü§¤²ÜÏñ¶É¦öðÖµ¢¿Ã¦¢ ´õ·Æüó¡ÒäÓõ²Æ­§ñáÑ à¨¤ðçÎ¥°ÇüöðºÖÉõ³Ã¦ ¥äÓ§±Åªª¢Ð¶ÔÚÎ¦µÇ« ðÛæ×Þ¥ä¨§÷æÑÜÏó´®¤§Ð³ÌûãÈý¦õÛãÑÞú¾È¨¢ªÒáÝÝñ±Èúó¤ÑçÎ¡â­ª¡Ö²ÔÝË¡ç«¡÷Óä§µÀ¨«õ¶Õ÷±ú¤¡ä×ÚÈôã¨ñõÛçÓÛõ±À® ¤ÒáÝÏú¾Â¨¢òáÜ¦àÃú¢ñäõå¨ñ¥àÕõ¿© ¢µÕ¡àÉ­¦¦ÔºÎð¶Æ¦÷ðÔæÉõ·ùðòÚµÝòµù¥÷ÚáÓÜÉûä©ªªÒ»Òñ²¬ö¥Ö»ðâÂ¨ªªÖ³ÑÞÌû³È¯¢¥Ð²ÐÝóäÃú÷ªÕãÎ÷²®«¢ã×Èô³Ä© òÕ´ÔÏ¦±«ªõÐàÔÌô¾È«ñòàÖú²Åý÷÷Õ²Õð¾Æ¬¦÷°ò·Å©ðõÖµÓÙ ³Âþ¦ñæÝûäþö¡Ò°ò´Å©ð«±ÖÎû±Å¯ôöÐàÐñ³§«¦ÔçÜÜ§´Ä®¦¥ÛºûåÃùö«äõ±Å¦ð¦Ñ³Û÷°¯ö¦ÚãÕÛô¿¦«ñÐäÐÉôå¯öñæÔÉñàþ¥ªÐ°Ô âÅ­¤ñà åýó¥µÉ °ª£«Ð",
+          "containsHost": false,
+          "containsUser": false,
+          "containsName": false,
+          "size": 17988
+        },
+        "emptyPreset": {
+          "formValid": false,
+          "presetValid": true,
+          "msg": "",
+          "shot": "MTC-20_empty_preset.png"
+        },
+        "port99999": {
+          "valid": false,
+          "msg": "Value must be less than or equal to 65535.",
+          "value": "99999",
+          "shot": "MTC-21_port_99999.png"
+        },
+        "port0": {
+          "valid": false,
+          "msg": "Value must be greater than or equal to 1.",
+          "value": "0",
+          "shot": "MTC-22_port_0.png"
+        },
+        "port65536": {
+          "valid": false,
+          "msg": "Value must be less than or equal to 65535.",
+          "value": "65536",
+          "shot": "MTC-22_port_65536.png"
+        },
+        "xss": {
+          "dialogFired": null,
+          "download": {
+            "error": "page.waitForEvent: Timeout 20000ms exceeded while waiting for event \"download\""
+          },
+          "shot": "MTC-24_xss_name.png"
+        },
+        "downloadGet": {
+          "status": 405
+        }
+      }
+    },
+    {
+      "id": "MTC-29..34",
+      "item": "Blog",
+      "detail": {
+        "list": {
+          "count": 16,
+          "sample": [
+            "/blog/",
+            "/blog/kategori/produk-digital/",
+            "/blog/panduan-lengkap-paket-data-internet-murah-untuk-semua-operator-3/",
+            "/blog/5-alasan-mengapa-token-pln-listrik-online-lebih-praktis-2/",
+            "/blog/cara-beli-pulsa-online-murah-dan-aman-di-2025-4/",
+            "/blog/cara-cek-dan-tambah-masa-aktif-kartu-sim-dengan-mudah-2/",
+            "/blog/vpn-untuk-kerja-remote-protokol-mana-yang-paling-stabil-2/",
+            "/blog/vpn-untuk-kerja-remote-protokol-mana-yang-paling-stabil-1/"
+          ]
+        },
+        "detail": {
+          "title": "Panduan Lengkap Paket Data Internet Murah untuk Semua Operat | GRNStore Blog",
+          "h1": "Panduan Lengkap Paket Data Internet Murah untuk Semua Operator",
+          "textLen": 2297,
+          "brokenImgs": 0,
+          "url": "/blog/panduan-lengkap-paket-data-internet-murah-untuk-semua-operator-3/",
+          "shot": "MTC-30_blog_detail.png"
+        },
+        "kategori": {
+          "status": "loaded",
+          "title": "Produk Digital - Blog GRNStore | Tips Digital & Tutorial PPOB, VPN, Pulsa",
+          "h1": "Produk Digital",
+          "links": 19,
+          "shot": "MTC-31_blog_kategori.png"
+        }
+      }
+    }
+  ],
+  "console": {
+    "/login/": {
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 403 ()",
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "%c%d font-size:0;color:transparent NaN",
+        "%c%d font-size:0;color:transparent NaN",
+        "%c%o font-size:0;color:transparent {}",
+        "%c%o font-size:0;color:transparent {}",
+        "Failed to load resource: the server responded with a status of 403 ()",
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "%c%d font-size:0;color:transparent NaN",
+        "%c%d font-size:0;color:transparent NaN",
+        "%c%o font-size:0;color:transparent {}",
+        "%c%o font-size:0;color:transparent {}"
+      ],
+      "failedRequests": [
+        "https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/i/a696ea31cbb5fd03/Cq8pwFxR8Eh53zx3SimpeSuUguq :: net::ERR_NAME_NOT_RESOLVED",
+        "https://ca2.cloudflarecaptcha.com/ :: net::ERR_CERT_AUTHORITY_INVALID",
+        "https://ca1.cloudflarecaptcha.com/ :: net::ERR_CERT_AUTHORITY_INVALID"
+      ]
+    },
+    "/register/": {
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 403 ()",
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "%c%d font-size:0;color:transparent NaN",
+        "%c%d font-size:0;color:transparent NaN",
+        "%c%o font-size:0;color:transparent {}",
+        "%c%o font-size:0;color:transparent {}",
+        "Failed to load resource: the server responded with a status of 403 ()",
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "%c%d font-size:0;color:transparent NaN",
+        "%c%d font-size:0;color:transparent NaN",
+        "%c%o font-size:0;color:transparent {}",
+        "%c%o font-size:0;color:transparent {}"
+      ],
+      "failedRequests": []
+    },
+    "/halaman-tidak-ada-404/": {
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
+      "failedRequests": []
+    },
+    "/blog/": {
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    "/harga/": {
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    "/generator-config-http-custom/": {
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    "/": {
+      "consoleErrors": [],
+      "failedRequests": []
+    }
+  },
+  "headful": {
+    "/login/": {
+      "status": 403,
+      "title": "Tunggu sebentar...",
+      "cfChallenge": true,
+      "shot": "MTC_HEADFUL__login_.png"
+    },
+    "/register/": {
+      "status": 403,
+      "title": "Tunggu sebentar...",
+      "cfChallenge": true,
+      "shot": "MTC_HEADFUL__register_.png"
+    }
+  },
+  "finishedAt": "2026-12-13T18:12:01.616Z"
+}

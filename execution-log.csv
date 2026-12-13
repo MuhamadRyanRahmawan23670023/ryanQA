@@ -1,0 +1,50 @@
+MTC ID,Modul,Tipe,Status,Actual Result,Evidence,Catatan / Defect
+MTC-01,Landing,Positif,Pass,"Homepage HTTP 200; title memuat GRNStore; H1 Satu akun semua transaksi tampil.",evidence/MTC-01__.png,
+MTC-02,Landing,Positif,Pass,"Popup promo muncul saat kunjungan pertama dan memiliki tombol close; teks URL di dalam popup terlihat terpotong/overflow secara visual.",evidence/MTC-02_popup_first.png,D-01 Low - teks URL popup overflow
+MTC-03,Landing,Positif,Pass,"Setelah popup ditutup lalu halaman di-reload pada konteks yang sama popup tidak muncul lagi.",evidence/MTC-03_popup_after_refresh.png,
+MTC-04,Landing,Positif,Pass,"Link navigasi /, /blog/, /harga/, /generator-config-http-custom/ terdeteksi; link Login/Register ada tetapi tujuan auth terblokir Cloudflare.",evidence/MTC-01__.png,Detail auth pada MTC-35 dan MTC-40
+MTC-05,Landing,Positif,Not Executed,"Tidak dieksekusi karena scope screenshot disepakati desktop/web saja.",,
+MTC-06,Landing,Positif,Fail,"Tidak ditemukan anchor href wa.me/WhatsApp maupun teks WhatsApp pada DOM landing page desktop.",evidence/MTC-06_home_whatsapp.png,D-02 Low - CTA WhatsApp tidak terdeteksi bila memang disyaratkan bisnis
+MTC-07,Landing,Negatif,Pass,"URL tidak valid mengembalikan HTTP 404 dengan halaman custom 404 - Halaman Tidak Ditemukan.",evidence/MTC-07__halaman_tidak_ada_404_.png,
+MTC-08,Harga,Positif,Pass,"12 tab kategori PPOB ditemukan dengan label/slug sesuai TC: Aktivasi Perdana, Aktivasi Voucher, Data, E-Money, Games, Masa Aktif, PLN, Paket SMS & Telpon, Pulsa, Streaming, TV, Voucher. Tab PPOB harus diklik dulu karena default section adalah VPN.",evidence/MTC-08b_initial_state.png; evidence/MTC-08_tabs.png,
+MTC-09,Harga,Positif,Pass,"Klik PPOB memuat kategori default 64 produk ditemukan; klik PLN mengganti daftar menjadi 43 produk ditemukan dan tab aktif berpindah.",evidence/MTC-09b_ppob_loaded.png; evidence/MTC-09c_tab_pln_loaded.png,
+MTC-10,Harga,Positif,Pass,"Nama produk, harga berformat Rupiah, dan status tampil. Kategori Data memuat 2411 produk. Ditemukan nama PLN 5.000 muncul beberapa kali dengan harga berbeda tanpa pembeda provider pada tabel.",evidence/MTC-10b_data_category.png,D-03 Observation - nama produk duplikat dengan harga berbeda
+MTC-11,Harga,Positif,Pass,"Pada tab PLN search PLN menghasilkan 43 produk ditemukan berisi produk PLN.",evidence/MTC-11b_search_PLN.png,
+MTC-12,Harga,Negatif,Pass,"Search xyzproduk999 menghasilkan pesan Tidak ada produk tersedia di kategori ini.",evidence/MTC-12b_search_none.png,
+MTC-13,Harga,Positif,Pass,"Search pln huruf kecil sama dengan PLN (43 produk); search parsial 5.000 menghasilkan 8 produk. Case-insensitive dan partial match bekerja.",evidence/MTC-13b_search_lower.png; evidence/MTC-13c_search_partial.png,
+MTC-14,Harga,Positif,Pass,"Saat search berisi PLN lalu tab diganti ke Pulsa search dikosongkan dan daftar Pulsa tampil 649 produk ditemukan.",evidence/MTC-14_tab_switch_with_search.png,
+MTC-15,Harga,Negatif,Not Executed,"Skenario spasi saja dan satu karakter belum dijalankan pada run ini.",,
+MTC-16,Harga,Positif,Pass,"Akses langsung /harga/ berhasil HTTP 200 dan section VPN default tampil; PPOB dapat dibuka dari deep link yang sama.",evidence/MTC-08__harga_.png,
+MTC-17,Generator,Positif,Pass,"Form memiliki preset, enhanced, host, port, username, password, v2ray_uri, wildcard_addr, name. Visibilitas dinamis per preset: SSH group atau V2Ray group; wildcard hanya preset mode wildcard.",evidence/MTC-17_form_fields.png,
+MTC-18,Generator,Positif,Pass,"Submit SSH valid mengunduh MY_CONFIG.hc 35976 bytes dan membuka halaman sukses Config berhasil dibuat dengan Download manual.",evidence/MTC-18c_success_page.png; evidence/downloads/MY_CONFIG.hc,
+MTC-19,Generator,Positif,Blocked,"File .hc hasil generate bersifat binary/obfuscated (printable ratio 0) sehingga isi host/port/user/name tidak dapat diverifikasi dari Notepad. Pengaruh input dibuktikan lewat perbedaan hash SHA-256.",evidence/downloads/MY_CONFIG.hc,D-04 Blocker verifikasi manual isi file
+MTC-20,Generator,Negatif,Pass,"Form kosong invalid pada field required runtime. Catatan penting: asumsi Jira TC-09 bahwa hanya preset yang required tidak tepat; preset adalah select yang selalu punya nilai default sedangkan host/port/username/password menjadi required pada mode SSH (dinamis). Server juga menolak wildcard format salah.",evidence/MTC-20b_empty_all.png; evidence/MTC-wildcard_invalid_domain_pattern.png,D-05 Dokumentasi TC-09 perlu dikoreksi
+MTC-21,Generator,Negatif,Pass,"Port 99999 tidak valid dengan pesan Value must be less than or equal to 65535.",evidence/MTC-21_port_99999.png,
+MTC-22,Generator,Negatif,Pass,"Port 0 tidak valid (min 1) dan port 65536 tidak valid (max 65535).",evidence/MTC-22_port_0.png; evidence/MTC-22_port_65536.png,
+MTC-23,Generator,Positif,Not Executed,"Batas valid port 1 dan 65535 belum dijalankan pada run ini.",,
+MTC-24,Generator,Negatif,Pass,"Name berisi <script>alert(1)</script> tidak memicu dialog; filename hasil ter-sanitasi menjadi scriptalert1script.hc dan file tidak memuat teks script literal.",evidence/MTC-24b_xss.png; evidence/downloads/scriptalert1script.hc,
+MTC-25,Generator,Negatif,Not Executed,"Karakter spesial lain emoji dan teks sangat panjang belum dijalankan pada run ini.",,
+MTC-26,Generator,Positif,Pass,"Toggle Mode Enhanced hanya tampil pada preset edu-sumatra-ssh-enhanced. Pada preset tersebut enhanced OFF hash 52ff7f38 dan ON hash 79ae5e24 sehingga file berbeda dan berpengaruh nyata.",evidence/downloads/edu_enhanced_off_MY_CONFIG.hc; evidence/downloads/edu_enhanced_on_MY_CONFIG.hc,
+MTC-27,Generator,Positif,Pass,"v2ray_uri mengubah hash file (wa-timur base 13ff2948 menjadi ee779b50 saat URI diubah). Wildcard kosong sama dengan wildcard eksplisit default 104.18.17.214 (hash aa62cbe0) dan berubah menjadi 845d3da2 saat IP diganti 1.2.3.4.",evidence/downloads/v2ray_base_MY_CONFIG.hc; evidence/downloads/wildcard_changed_ip_MY_CONFIG.hc,
+MTC-28,Generator,Positif,Pass,"Double submit tidak menghasilkan error halaman; file yang dihasilkan identik pada input sama.",evidence/MTC-18c_success_page.png,
+MTC-29,Blog,Positif,Pass,"/blog/ HTTP 200; daftar artikel tampil dengan 16 tautan /blog/ terdeteksi termasuk kategori dan artikel.",evidence/MTC-29__blog_.png,
+MTC-30,Blog,Positif,Pass,"Detail artikel pertama terbuka dengan judul dan konten; textLen 2297 dan 0 broken images pada halaman detail yang diperiksa.",evidence/MTC-30_blog_detail.png,
+MTC-31,Blog,Positif,Pass,"Halaman kategori /blog/kategori/produk-digital/ terbuka dengan H1 Produk Digital dan 19 tautan artikel/kategori.",evidence/MTC-31_blog_kategori.png,
+MTC-32,Blog,Negatif,Pass,"Slug artikel tidak ada mengembalikan HTTP 404 halaman custom.",evidence/MTC-07__halaman_tidak_ada_404_.png,
+MTC-33,Blog,Positif,Not Executed,"Gambar detail terverifikasi tidak broken pada satu artikel; pemeriksaan seluruh link internal artikel belum dilakukan menyeluruh.",evidence/MTC-30_blog_detail.png,
+MTC-34,Blog,Positif,Not Executed,"Skenario tombol Back browser belum dieksekusi pada run ini.",,
+MTC-35,Auth,Positif,Blocked,"/login/ di browser scripted headless dan headful/show tetap HTTP 403 halaman Cloudflare Melakukan verifikasi keamanan / Tunggu sebentar...",evidence/MTC-35__login_.png; evidence/MTC_HEADFUL__login_.png,D-06 Environment - Cloudflare challenge
+MTC-36,Auth,Negatif,Blocked,"Tidak dapat dieksekusi karena /login/ terblokir Cloudflare sebelum form tampil.",evidence/MTC-35__login_.png,
+MTC-37,Auth,Negatif,Blocked,"Tidak dapat dieksekusi karena /login/ terblokir Cloudflare sebelum form tampil.",evidence/MTC-35__login_.png,
+MTC-38,Auth,Positif,Blocked,"Tidak dapat dieksekusi karena /login/ terblokir Cloudflare sebelum form tampil.",evidence/MTC-35__login_.png,
+MTC-39,Auth,Positif,Blocked,"Tidak dapat dieksekusi karena /login/ terblokir Cloudflare sebelum form tampil.",evidence/MTC-35__login_.png,
+MTC-40,Auth,Positif,Blocked,"/register/ di browser scripted headless dan headful/show tetap HTTP 403 halaman Cloudflare Melakukan verifikasi keamanan / Tunggu sebentar...",evidence/MTC-42__register_.png; evidence/MTC_HEADFUL__register_.png,D-06 Environment - Cloudflare challenge
+MTC-41,Auth,Negatif,Blocked,"Tidak dapat dieksekusi karena /register/ terblokir Cloudflare sebelum form tampil.",evidence/MTC-42__register_.png,
+MTC-42,Auth,Negatif,Blocked,"Tidak dapat dieksekusi karena /register/ terblokir Cloudflare sebelum form tampil.",evidence/MTC-42__register_.png,
+MTC-43,Lintas Fungsi,Positif,Not Executed,"Responsif mobile/tablet tidak dieksekusi sesuai pilihan screenshot web/desktop.",,
+MTC-44,Lintas Fungsi,Positif,Not Executed,"Cross-browser Firefox/Edge belum dijalankan; run ini memakai Chromium.",,
+MTC-45,Lintas Fungsi,Positif,Not Executed,"Keyboard-only navigation belum dieksekusi.",,
+MTC-46,Lintas Fungsi,Positif,Not Executed,"Audit aksesibilitas formal belum dieksekusi.",,
+MTC-47,Lintas Fungsi,Positif,Not Executed,"Timing load formal per halaman tidak diinstrumentasikan pada run ini; hanya observasi kategori Data cepat ter-load.",evidence/MTC-10b_data_category.png,
+MTC-48,Lintas Fungsi,Negatif,Pass,"GET langsung ke /generator-config-http-custom/download/ ditolak HTTP 405.",evidence/MTC-18c_success_page.png,
+MTC-49,Lintas Fungsi,Positif,Pass,"Halaman publik /, /harga/, /generator-config-http-custom/, /blog/ tanpa console error dan tanpa failed request berarti. Error hanya muncul pada halaman challenge Cloudflare dan favicon 404.",evidence/MTC-01__.png; evidence/MTC-29__blog_.png,

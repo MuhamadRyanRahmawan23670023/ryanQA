@@ -1,0 +1,65 @@
+{
+  "steps": [],
+  "initial": {
+    "activeServiceTab": "vpn",
+    "activeSection": "section-vpn",
+    "activeCategory": "aktivasi-perdana",
+    "containerText": "Memuat produk...",
+    "containerVisible": false,
+    "shot": "MTC-08b_initial_state.png"
+  },
+  "afterPpobTab": {
+    "text": "64 produk ditemukan\n\nAXIS\n4 produk\nPRODUK\tHARGA\tSTATUS\nAktivasi Perdana Axis 3 GB 30 Hari\tRp 7.000\t\nTersedia\n\nAktivasi Perdana Axis 3 GB 30 Hari\tRp 7.010\t\nTersedia\n\nAktivasi Perdana Axis 3 GB 30 Hari\t",
+    "cards": 8,
+    "rows": 71,
+    "shot": "MTC-09b_ppob_loaded.png"
+  },
+  "catPln": {
+    "text": "43 produk ditemukan\n\nPLN\n43 produk\nPRODUK\tHARGA\tSTATUS\nCek Nama Token PLN\tRp 16\t\nTersedia\n\nPLN 5.000\tRp 6.899\t\nTersedia\n\nPLN 5.000\tRp 6.955\t\nTersedia\n\nPLN 5.000",
+    "rows": 44,
+    "firstRows": [
+      "PRODUK HARGA STATUS",
+      "Cek Nama Token PLN Rp 16 Tersedia",
+      "PLN 5.000 Rp 6.899 Tersedia",
+      "PLN 5.000 Rp 6.955 Tersedia"
+    ],
+    "active": "pln",
+    "shot": "MTC-09c_tab_pln_loaded.png"
+  },
+  "searchPLN": {
+    "rows": 44,
+    "text": "43 produk ditemukan\n\nPLN\n43 produk\nPRODUK\tHARGA\tSTATUS\nCek Nama Token PLN\tRp 16\t\nTersedia\n\nPLN 5.000\tRp 6.899\t\nTersedia\n\nPLN 5.000\tRp 6.955\t\nTersedia\n\nPLN 5.000",
+    "empty": false,
+    "shot": "MTC-11b_search_PLN.png"
+  },
+  "searchLower": {
+    "rows": 44,
+    "text": "43 produk ditemukan\n\nPLN\n43 produk\nPRODUK\tHARGA\tSTATUS\nCek Nama Token PLN\tRp 16\t\nTersedia\n\nPLN 5.000\tRp 6.899\t\nTersedia\n\nPLN 5.000\tRp 6.955\t\nTersedia\n\nPLN 5.000",
+    "empty": false,
+    "shot": "MTC-13b_search_lower.png"
+  },
+  "searchPartial": {
+    "rows": 9,
+    "text": "8 produk ditemukan\n\nPLN\n8 produk\nPRODUK\tHARGA\tSTATUS\nPLN 5.000\tRp 6.899\t\nTersedia\n\nPLN 5.000\tRp 6.955\t\nTersedia\n\nPLN 5.000\tRp 7.155\t\nTersedia\n\nPLN 5.000\tRp 7.32",
+    "empty": false,
+    "shot": "MTC-13c_search_partial.png"
+  },
+  "searchNone": {
+    "rows": 0,
+    "text": "Tidak ada produk tersedia di kategori ini.",
+    "empty": true,
+    "shot": "MTC-12b_search_none.png"
+  },
+  "tabSwitchDuringSearch": {
+    "searchBefore": "PLN",
+    "searchAfter": "",
+    "rows": 656,
+    "text": "649 produk ditemukan\n\nAXIS\n35 produk\nPRODUK\tHARGA\tSTATUS\nAxis 5.000\tRp 5.800\t\nTersedia\n\nAxis 5.000\tRp 6.395\t\nTersedia\n\nA",
+    "shot": "MTC-14_tab_switch_with_search.png"
+  },
+  "perfData": {
+    "ms": 972,
+    "rows": 2418,
+    "shot": "MTC-10b_data_category.png"
+  }
+}
